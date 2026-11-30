@@ -92,7 +92,7 @@ How to use these cards is in [Tickets and Pull Requests](Tickets-and-Pull-Reques
 
 The page offers a search ("Search repositories"), **Show archived** and **Show hidden**, 12 repositories per page. A line says which install this is ("This install is called ...") and why: it claims a repository on the ticket source the first time an issue arrives, so a second tasklane on the same repository stays out of its way. A card shows the name, `private` or `public`, the main language, "N need you", open and merged counts, the model tokens of the last 30 days, "active N ago" and a pill: `working on its own` (full), `asks first` (triage) or `idle` (watch). Every setting is in [Repositories and Settings](Repositories-and-Settings).
 
-> **Note:** in release 0.1.0-alpha.5 the `triage` card still says "The first approval switches the repository to full", and the `full` card still describes the behaviour from before alpha.5. Neither is true: an approval never changes the mode, and `full` is hands-off. The cards are corrected on `main` and will be right in the next release. See [Autonomy and Approvals](Autonomy-and-Approvals).
+> **Note:** in releases up to 0.1.0-alpha.5 the `triage` card said "The first approval switches the repository to full", and the `full` card described the behaviour from before alpha.5. Neither was true: an approval never changes the mode, and `full` is hands-off. Since 0.1.0-alpha.6 the cards say so. See [Autonomy and Approvals](Autonomy-and-Approvals).
 
 ## Ask the AI
 

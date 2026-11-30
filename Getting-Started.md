@@ -22,7 +22,7 @@ docker compose -f docker-compose.prod.yml up -d --build
 docker compose -f docker-compose.prod.yml logs tasklane     # the admin token is printed once
 ```
 
-To install exactly release 0.1.0-alpha.5, run `git checkout v0.1.0-alpha.5` after the clone and before the build. The first build compiles the Rust daemon inside Docker, so it is slow; later starts reuse the image. The compose file refuses to start without `POSTGRES_PASSWORD` and needs the same value on every `docker compose` command, so keep it exported in your shell or put `POSTGRES_PASSWORD=<value>` in a `.env` file next to the compose file.
+To install exactly release 0.1.0-alpha.6, run `git checkout v0.1.0-alpha.6` after the clone and before the build. The first build compiles the Rust daemon inside Docker, so it is slow; later starts reuse the image. The compose file refuses to start without `POSTGRES_PASSWORD` and needs the same value on every `docker compose` command, so keep it exported in your shell or put `POSTGRES_PASSWORD=<value>` in a `.env` file next to the compose file.
 
 What the stack is:
 
@@ -41,7 +41,7 @@ What the stack is:
 
 Copy the token now. It is also kept in the file named in that line, inside the `workdata` volume, readable only by tasklane. To choose your own token instead, set `TASKLANE_ADMIN_TOKEN` (at least 24 characters, not too repetitive) in the environment before the first start. Back that volume up like any other secret.
 
-> **Note:** for 0.1.0-alpha.5 this path was tested on a fresh install through `docker-compose.prod.yml`: the stack started, printed the admin token once, the sign-in worked, every console page answered, and `tasklane doctor` reported 45 migrations applied with only two warnings (no Docker sandbox chosen, no public address set). The daemon stopped in 1 to 3 seconds when idle, and the same admin token still worked after a restart. What was not run for real is listed in [Roadmap and Status](Roadmap-and-Status).
+> **Note:** for 0.1.0-alpha.6 this path was tested on a fresh install through `docker-compose.prod.yml`: the stack started, printed the admin token once, the sign-in worked, every console page answered, and `tasklane doctor` reported 45 migrations applied with only two warnings (no Docker sandbox chosen, no public address set). The daemon stopped in 1 second when idle, and the same admin token still worked after a restart. What was not run for real is listed in [Roadmap and Status](Roadmap-and-Status).
 
 > **Warning:** the compose file publishes the console on `127.0.0.1:8080` only. For anything but a local try, put a TLS reverse proxy in front of it. The admin token is the key to the whole console.
 

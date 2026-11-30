@@ -1,6 +1,6 @@
 # Roadmap and Status
 
-tasklane is **pre-release software: 0.1.0-alpha.5**. This page says what has run for real, what has only run against stand-in services, what is built, what is listed as next and what is not part of this repository, using the repository's own README and roadmap. "Run for real" means it ran against live GitHub and live Claude, not only in tests. The roadmap has no dates, and this wiki adds none and promises nothing beyond what the repository says.
+tasklane is **pre-release software: 0.1.0-alpha.6**. This page says what has run for real, what has only run against stand-in services, what is built, what is listed as next and what is not part of this repository, using the repository's own README and roadmap. "Run for real" means it ran against live GitHub and live Claude, not only in tests. The roadmap has no dates, and this wiki adds none and promises nothing beyond what the repository says.
 
 > **Warning:** read the three lists below before you point tasklane at real work. Run a supervised dry run on a throwaway repository first.
 
@@ -75,7 +75,7 @@ The roadmap says some parts of the original design are scale and governance feat
 - Anyone who can open an issue on a repository tasklane watches can cause a triage run (a read-only model run, so cost). Their tickets never run unattended, and at most 25 triage runs wait at once.
 - Mounting the Docker socket for the sandbox is as powerful as root on that machine; use a machine you dedicate to tasklane.
 - The console's **Stop** for a running agent only reaches a run on the same host and process namespace.
-- A downgrade path and a rolling upgrade are not among the things that were tested for alpha.5 ([Releases](Releases)).
+- A downgrade path and a rolling upgrade are not among the things that were tested for alpha.6 ([Releases](Releases)).
 
 ## Where the newest status lives
 

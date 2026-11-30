@@ -1,6 +1,6 @@
 # FAQ
 
-Short answers to the questions people ask first, each with a link to the page that has the detail. Everything here describes release 0.1.0-alpha.5, which is an alpha: where something has only run against stand-in services, the answer says so.
+Short answers to the questions people ask first, each with a link to the page that has the detail. Everything here describes release 0.1.0-alpha.6, which is an alpha: where something has only run against stand-in services, the answer says so.
 
 ## About tasklane
 

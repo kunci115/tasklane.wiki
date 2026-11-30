@@ -25,7 +25,7 @@ This page is for people who change tasklane: how to build it, how to run it from
 | `contrib/` | `watchdog`, `gbrain-context-gateway`, `evals-live` |
 | `docker/` | The sandbox's preview tools and the egress proxy, with their tests |
 | `evals/` | Fixed model cases for the roles, and their baseline |
-| `migrations/` | The Postgres schema, `NNNN_name.sql`, 45 files at alpha.5 |
+| `migrations/` | The Postgres schema, `NNNN_name.sql`, 45 files at alpha.6 |
 
 ## Build and test
 
@@ -100,12 +100,12 @@ A run exits with 1 when a case passes less often than the baseline (minus `--tol
 The steps, as `CONTRIBUTING.md` lists them:
 
 1. Raise the version in `Cargo.toml` (`cargo check` refreshes `Cargo.lock`).
-2. Give the CHANGELOG its release heading (for example `## 0.1.0-alpha.5 (2026-11-30)`).
+2. Give the CHANGELOG its release heading (for example `## 0.1.0-alpha.6 (2026-11-30)`).
 3. Update the status line in the README.
-4. Write `.github/release-notes/<tag>.md`. It is shown above the generated list on the release page. The alpha.5 notes are built from four headings: what to do **before you upgrade**, **what changed**, **install**, and **what was tested** (and what was not).
+4. Write `.github/release-notes/<tag>.md`. It is shown above the generated list on the release page. The alpha.5 and alpha.6 notes are built from the same four headings: what to do **before you upgrade**, **what changed**, **install**, and **what was tested** (and what was not).
 5. Push an annotated tag `v<version>`.
 
-Pushing a tag that starts with `v` runs `.github/workflows/release.yml`. It builds the image and pushes `ghcr.io/kunci115/tasklane:<tag>`, reads `.github/release-notes/<tag>.md` as the body (when the file exists) with the generated notes below it, and publishes a GitHub release. **A tag with a hyphen** (`v0.1.0-alpha.5`) is a pre-release: the release is marked as one and the image does not get the `latest` tag. A tag without a hyphen gets `latest` as well.
+Pushing a tag that starts with `v` runs `.github/workflows/release.yml`. It builds the image and pushes `ghcr.io/kunci115/tasklane:<tag>`, reads `.github/release-notes/<tag>.md` as the body (when the file exists) with the generated notes below it, and publishes a GitHub release. **A tag with a hyphen** (`v0.1.0-alpha.6`) is a pre-release: the release is marked as one and the image does not get the `latest` tag. A tag without a hyphen gets `latest` as well.
 
 ## Contributing
 
